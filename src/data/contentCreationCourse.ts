@@ -207,6 +207,9 @@ export const contentCreationModules: CourseModule[] = [
       "Lesson 2: Mic Setup and Recording",
       "Lesson 3: Voice Modulation and Tone",
       "Lesson 4: Recording a Reel Voice Over",
+      "Lesson 5: Mic Live Recording Test",
+      "Lesson 6: Using the DJI Mic",
+      "Lesson 7: Using the Hollyland Mic",
     ],
     preview: {
       id: "SXKPfrJsEac",
