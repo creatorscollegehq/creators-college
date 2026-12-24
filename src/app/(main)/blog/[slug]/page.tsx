@@ -17,11 +17,15 @@ export const revalidate = 60; // Dynamic ISR revalidation
 // src/app/(main)/cecil-srungarapati/page.tsx Person @id exactly.
 const CECIL_PERSON_ID = "https://www.creatorscollege.in/cecil-srungarapati#person";
 const CECIL_PROFILE_URL = "https://www.creatorscollege.in/cecil-srungarapati";
-const CECIL_IMAGE = "https://www.creatorscollege.in/cecil.jpg";
+const CECIL_IMAGE =
+  "https://www.creatorscollege.in/cecil-srungarapati-founder-creators-college.jpeg";
 const CECIL_SAME_AS = [
+  "https://www.wikidata.org/wiki/Q142246227",
+  "https://www.crunchbase.com/person/cecil-srungarapati",
+  "https://www.youtube.com/@HyderabadRealEstatebyCK",
   "https://www.instagram.com/cecil_srungarapati/",
-  "https://www.facebook.com/profile.php?id=100003936120952",
   "https://www.linkedin.com/in/cecilsrungarapati/",
+  "https://www.facebook.com/profile.php?id=100003936120952",
 ];
 
 // Fetch post data by slug helper
@@ -258,6 +262,7 @@ export default async function BlogPostDetail({ params }: PageProps) {
     "author": authorSchema,
     "publisher": {
       "@type": "Organization",
+      "@id": "https://www.creatorscollege.in#organization",
       "name": "Creators College",
       "logo": {
         "@type": "ImageObject",
@@ -362,7 +367,7 @@ export default async function BlogPostDetail({ params }: PageProps) {
                   <Link href="/cecil-srungarapati" className="shrink-0 group">
                     <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-brand-orange group-hover:scale-105 transition shadow-md">
                       <img
-                        src="/cecil.jpg"
+                        src="/cecil-srungarapati-founder-creators-college.jpeg"
                         alt="Cecil Srungarapati - Founder & CEO of Creators College"
                         className="w-full h-full object-cover object-top"
                       />

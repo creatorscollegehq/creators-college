@@ -100,6 +100,8 @@ export default function RootLayout({
                 "@id": "https://www.creatorscollege.in/cecil-srungarapati#person"
               },
               "sameAs": [
+                "https://www.wikidata.org/wiki/Q142246240",
+                "https://www.crunchbase.com/organization/creators-college",
                 "https://www.youtube.com/@creatorscollegeofficial",
                 "https://www.instagram.com/creatorscollege_/",
                 "https://www.facebook.com/profile.php?id=61591290489327",
@@ -122,10 +124,10 @@ export default function RootLayout({
               "priceRange": "INR",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "Hyderabad Campus",
+                "streetAddress": "KPHB Road No 1",
                 "addressLocality": "Hyderabad",
                 "addressRegion": "TS",
-                "postalCode": "500001",
+                "postalCode": "500085",
                 "addressCountry": "IN"
               },
               "url": "https://www.creatorscollege.in/"

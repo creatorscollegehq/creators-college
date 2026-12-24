@@ -83,7 +83,7 @@ export default function CecilSrungarapatiPage() {
         "url": "https://www.creatorscollege.in/cecil-srungarapati",
         "name": "Cecil Srungarapati | Founder & CEO of Creators College",
         "description":
-          "Cecil Srungarapati is the Founder & CEO of Creators College, founder of Telugu Tea Talks, and CEO of Perfect Prime News. Learn about his journey, experience and work.",
+          "Cecil Srungarapati is the Founder & CEO of Creators College, founder of Telugu Tea Talks, and CEO of Perfect Prime News.",
         "breadcrumb": {
           "@type": "BreadcrumbList",
           "itemListElement": [
@@ -91,7 +91,7 @@ export default function CecilSrungarapatiPage() {
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://www.creatorscollege.in"
+              "item": "https://www.creatorscollege.in/"
             },
             {
               "@type": "ListItem",
@@ -109,35 +109,57 @@ export default function CecilSrungarapatiPage() {
         "@type": "Person",
         "@id": "https://www.creatorscollege.in/cecil-srungarapati#person",
         "name": "Cecil Srungarapati",
+        "alternateName": "సెసిల్ శృంగారపాటి",
+        "birthDate": "1995-08-30",
+        "gender": "Male",
+        "nationality": {
+          "@type": "Country",
+          "name": "India"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Hyderabad, Telangana, India"
+        },
         "jobTitle": "Founder & CEO, Creators College",
         "description":
-          "Cecil Srungarapati is an entrepreneur, educator, and content strategist based in Hyderabad, India. Founder & CEO of Creators College, founder of Telugu Tea Talks, and CEO of Perfect Prime News.",
+          "Cecil Srungarapati is an Indian entrepreneur, educator, and content strategist based in Hyderabad, India. He is the Founder & CEO of Creators College, founder of Telugu Tea Talks, and CEO of Perfect Prime News.",
         "image": "https://www.creatorscollege.in/cecil-srungarapati-founder-creators-college.jpeg",
         "url": "https://www.creatorscollege.in/cecil-srungarapati",
-        "worksFor": [
-          {
-            "@type": "EducationalOrganization",
-            "@id": "https://www.creatorscollege.in#organization",
-            "name": "Creators College",
-            "url": "https://www.creatorscollege.in"
-          },
-          {
-            "@type": "Organization",
-            "name": "Telugu Tea Talks"
-          },
-          {
-            "@type": "NewsMediaOrganization",
-            "name": "Perfect Prime News"
-          }
+        "knowsLanguage": ["Telugu", "English"],
+        "knowsAbout": [
+          "Content Creation",
+          "Video Editing",
+          "Digital Media Strategy",
+          "Social Media Growth"
         ],
         "alumniOf": {
           "@type": "EducationalOrganization",
           "name": "Aarupadai Veedu Institute of Technology (AVIT), Chennai"
         },
+        "worksFor": [
+          {
+            "@id": "https://www.creatorscollege.in#organization"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.instagram.com/telugu_tea_talks/#organization",
+            "name": "Telugu Tea Talks",
+            "sameAs": ["https://www.instagram.com/telugu_tea_talks/"]
+          },
+          {
+            "@type": "NewsMediaOrganization",
+            "@id": "https://www.instagram.com/perfectprimenews/#organization",
+            "name": "Perfect Prime News",
+            "sameAs": ["https://www.instagram.com/perfectprimenews/"]
+          }
+        ],
         "sameAs": [
+          "https://www.wikidata.org/wiki/Q142246227",
+          "https://www.crunchbase.com/person/cecil-srungarapati",
+          "https://www.youtube.com/@HyderabadRealEstatebyCK",
           "https://www.instagram.com/cecil_srungarapati/",
-          "https://www.facebook.com/profile.php?id=100003936120952",
-          "https://www.linkedin.com/in/cecilsrungarapati/"
+          "https://www.linkedin.com/in/cecilsrungarapati/",
+          "https://www.facebook.com/profile.php?id=100003936120952"
         ]
       }
     ]
@@ -159,7 +181,7 @@ export default function CecilSrungarapatiPage() {
       organization: "Telugu Tea Talks",
       type: "Digital Media Platform",
       description: "Digital content and business promotions platform with an engaged community.",
-      link: "https://www.instagram.com/cecil_srungarapati/",
+      link: "https://www.instagram.com/telugu_tea_talks/",
       isInternal: false,
       highlight: "800,000+ Followers",
       badgeColor: "bg-blue-600 text-white"
@@ -169,7 +191,7 @@ export default function CecilSrungarapatiPage() {
       organization: "Perfect Prime News",
       type: "News & Media Operations",
       description: "Digital media operations, team leadership, editorial workflows, and media execution.",
-      link: "https://www.linkedin.com/in/cecilsrungarapati/",
+      link: "https://www.instagram.com/perfectprimenews/",
       isInternal: false,
       highlight: "Editorial Leadership",
       badgeColor: "bg-emerald-600 text-white"
@@ -220,6 +242,45 @@ export default function CecilSrungarapatiPage() {
       url: "https://www.facebook.com/profile.php?id=100003936120952",
       icon: FacebookIcon,
       color: "hover:text-blue-600 hover:border-blue-600/30"
+    },
+    {
+      name: "YouTube",
+      handle: "@HyderabadRealEstatebyCK",
+      label: "Cecil Srungarapati",
+      url: "https://www.youtube.com/@HyderabadRealEstatebyCK",
+      icon: () => (
+        <svg xmlns="http://www.w3.org/2000/svg" width={20} height={20} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+          <path d="m10 15 5-3-5-3z" />
+        </svg>
+      ),
+      color: "hover:text-red-600 hover:border-red-600/30"
+    },
+    {
+      name: "Crunchbase",
+      handle: "cecil-srungarapati",
+      label: "Cecil Srungarapati",
+      url: "https://www.crunchbase.com/person/cecil-srungarapati",
+      icon: () => (
+        <svg xmlns="http://www.w3.org/2000/svg" width={20} height={20} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="3" />
+          <path d="M8 8v8M8 12h3M11 8v8M16 9.5a2.5 2.5 0 1 0 0 5" />
+        </svg>
+      ),
+      color: "hover:text-sky-600 hover:border-sky-600/30"
+    },
+    {
+      name: "Wikidata",
+      handle: "Q142246227",
+      label: "Cecil Srungarapati",
+      url: "https://www.wikidata.org/wiki/Q142246227",
+      icon: () => (
+        <svg xmlns="http://www.w3.org/2000/svg" width={20} height={20} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+        </svg>
+      ),
+      color: "hover:text-emerald-600 hover:border-emerald-600/30"
     },
     {
       name: "Official Academy",
